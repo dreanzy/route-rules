@@ -57,6 +57,8 @@ payload:
   - PROCESS-NAME,TuanjiePackageManager.exe
   # axure
   - PROCESS-NAME,AxureRP11.exe
+  # wireguard
+  - PROCESS-NAME,wireguard.exe
   # 123网盘-客服
   - DOMAIN-SUFFIX,7moor.com
   # qireader
@@ -68,3 +70,7 @@ payload:
   # DSH Remote: 信令/TURN 直连，避免 TUN 代理导致 WebRTC 打洞失败
   - DOMAIN-SUFFIX,trycloudflare.com
   - DOMAIN-SUFFIX,argotunnel.com
+  # stencil
+  - DOMAIN-SUFFIX,stencil.so
+  - DOMAIN-SUFFIX,iroh.stencil.so
+  - DOMAIN-SUFFIX,omp.sh
