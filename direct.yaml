@@ -59,6 +59,10 @@ payload:
   - PROCESS-NAME,AxureRP11.exe
   # wireguard
   - PROCESS-NAME,wireguard.exe
+  # honor
+  - PROCESS-NAME,HnCloudService.exe
+  - PROCESS-NAME,Hihonornote.exe
+  - DOMAIN-SUFFIX,hihonorcloud.com
   # 123网盘-客服
   - DOMAIN-SUFFIX,7moor.com
   # qireader
